@@ -576,8 +576,14 @@ width:100%;
   }
 
   .hero-slider{
-    height:60vh;
+    height: auto;
   }
+
+     .slide img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
 
   .dots{
     bottom:20px;
